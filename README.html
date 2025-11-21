@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ProjektX - Dokumentacja Techniczna</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height: 1.6; padding: 24px; max-width: 900px; margin: auto; }
+    pre { background:#f6f8fa; padding:12px; border-radius:6px; overflow:auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace; }
+    table { border-collapse: collapse; width:100%; }
+    th, td { border:1px solid #ddd; padding:8px; text-align:left; }
+    th { background:#f2f2f2; }
+    blockquote { border-left:4px solid #ddd; padding-left:12px; color:#555; margin:0 0 16px 0; }
+    hr { border: none; border-top: 1px solid #e1e4e8; margin: 24px 0; }
+    .meta { background:#f9fafb; padding:12px; border-radius:6px; margin-bottom:16px; }
+    .emoji { font-size:1.1em; }
+  </style>
+</head>
+<body>
+
+  <section id="hints">
+    <p><strong>Hints:</strong></p>
+    <p><strong>Ikonki użyte w plikach MD:</strong> to nic innego jak unicode</p>
+
+    <h3>Skróty klawiszowe</h3>
+    <ul>
+      <li>MacOs 🍎 -&gt; <code>ctrl + cmd + space</code></li>
+      <li>Windiws 🪟 -&gt; <code>win + .</code> lub <code>win + ;</code></li>
+    </ul>
+    <hr />
+  </section>
+
+  <header>
+    <h1>📓 ProjektX - Dokumentacja Techniczna</h1>
+    <div class="meta">
+      <p><strong>Wersja:</strong> 2.3.7</p>
+      <p><strong>Data ostatniej aktualizacai:</strong> 2025-02-14</p>
+      <p><strong>Autor:</strong> Zespół Frontend - Akademia Nowych Technologii</p>
+    </div>
+  </header>
+
+  <nav>
+    <h2>📌 Spis treści</h2>
+    <ol>
+      <li><a href="#opis-projektu">Opis projektu</a></li>
+      <li><a href="#specyfikacja">Specyfikacja</a></li>
+      <li><a href="#wymagania-systemowe">Wymagania systemowe</a></li>
+      <li><a href="#integracja">Intagracja</a></li>
+      <li><a href="#struktura-katalogow">Struktura katalogów</a></li>
+      <li><a href="#api-endpoints">API - Endpoints</a></li>
+      <li><a href="#konfiguracja-srodowiska">Konfiguracja środowiska</a></li>
+      <li><a href="#tabela-testow">Tabela testów</a></li>
+      <li><a href="#lista-zadan">Lista zadań do wykonania</a></li>
+      <li><a href="#licencja">Licencja</a></li>
+    </ol>
+    <p>
+      (linki przykładowe:)
+      <a href="https://chatgpt.com">Opis projektu</a>,
+      <a href="https://chatgpt.com">Specyfikaja</a>,
+      <a href="https://chatgpt.com">Wymagania systemowe</a>
+    </p>
+    <hr />
+  </nav>
+
+  <main>
+    <section id="opis-projektu">
+      <h2>🔍 Opis projektu</h2>
+      <p><strong>ProjektX</strong> to przykładowa aplikacja frontendowa zbudowana w ramach kursu.<br>
+      Głuwne cele projektu:</p>
+      <ul>
+        <li>prezentacja działania podstawowego API,</li>
+        <li>wykorzystanie lokalnego serwera dewoloperskiego,</li>
+        <li>demonstracja struktury projektowej,</li>
+        <li>praca z dokumentacją w formacie <strong>Markdown</strong></li>
+      </ul>
+
+      <blockquote>
+        <p>"Dokumentacja jest tak samo ważna jak kod." - <em>autor nieznany</em></p>
+      </blockquote>
+      <hr />
+    </section>
+
+    <section id="specyfikacja">
+      <h2>Specyfikacja techniczna</h2>
+      <p>Technologie:</p>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3 (BEM, zmienne CSS)</li>
+        <li>JavaScriot ES2022</li>
+        <li>Node.js v18.12.1</li>
+        <li>nmp 8.19.3</li>
+      </ul>
+
+      <p><strong>Build tools:</strong></p>
+      <ul>
+        <li>vite 4.5.0</li>
+        <li>ESLint 8.57.0</li>
+      </ul>
+      <hr />
+    </section>
+
+    <section id="wymagania-systemowe">
+      <h2>🖥️ Wymogania systemowe</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Komponenty</th>
+            <th>Minimalne</th>
+            <th>Rekomendowane</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>RAM</td>
+            <td>4 GB</td>
+            <td>8 GB</td>
+          </tr>
+          <tr>
+            <td>Procesor</td>
+            <td>2 rdzenie</td>
+            <td>4 rdzenie</td>
+          </tr>
+          <tr>
+            <td>Node.js</td>
+            <td>16.x</td>
+            <td>18.x</td>
+          </tr>
+          <tr>
+            <td>Przeglondarka</td>
+            <td>Chrome 95</td>
+            <td>Chrome 120</td>
+          </tr>
+        </tbody>
+      </table>
+      <hr />
+    </section>
+
+    <section id="instalacja">
+      <h2>🧩 Instalacja</h2>
+      <h3>Klonowanie repozetorium</h3>
+
+      <p><em>(Sekcja nie завершена w oryginalnym tekście — tu możesz dodać kroki instalacji, np. klon repozytorium, instalacja zależności itd.)</em></p>
+
+      <h4>Przykładowe kroki (do uzupełnienia):</h4>
+      <pre><code>git clone https://github.com/TwojRepozytorium/ProjektX.git
+cd ProjektX
+npm install
+npm run dev</code></pre>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <hr />
+    <p>Dokument wygenerowany z oryginalnego pliku Markdown.</p>
+  </footer>
+
+</body>
+</html>
